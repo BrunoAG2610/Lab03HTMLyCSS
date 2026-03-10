@@ -57,12 +57,15 @@ ul {
 }
 
 /* Logo */
-.logo a {
-    color: #ffffff;
-    font-size: 24px;
-    font-weight: bold;
-    white-space: nowrap;
+
+.logo {
+    font-size: 45px;
 }
+
+.logo span:nth-child(1){ color:#E53238; }
+.logo span:nth-child(2){ color:#0064D2; }
+.logo span:nth-child(3){ color:#F5AF02; }
+.logo span:nth-child(4){ color:#86B817; }
 
 .logo a:hover {
     color: #febd69;
