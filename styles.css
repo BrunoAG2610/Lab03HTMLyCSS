@@ -89,7 +89,7 @@ ul {
 }
 
 .search-bar .search-btn {
-    background-color: #febd69;
+    background-color: #ffffff;
     border: none;
     padding: 0 15px;
     cursor: pointer;
@@ -98,7 +98,7 @@ ul {
 }
 
 .search-bar .search-btn:hover {
-    background-color: #f3a847;
+    background-color: #ffffff;
 }
 
 /* Enlaces de navegación */
